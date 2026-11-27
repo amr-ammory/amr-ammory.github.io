@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amr-ammory.github.io/sitemap.xml

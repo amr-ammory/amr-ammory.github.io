@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0a00">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <title>منصة المتفوق | الموقع الرسمي</title>
+  <meta name="description" content="الموقع الرسمي لمنصة المتفوق، منصة تعليمية عاملة لطلاب هندسة الميكانيك، تجمع المواد والشروحات وتعرّف بفروع الهندسة ومسارات العمل.">
+  <link rel="canonical" href="https://amr-ammory.github.io/">
+  <link rel="icon" type="image/png" sizes="499x499" href="/favicon.png">
+  <link rel="shortcut icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="منصة المتفوق">
+  <meta property="og:title" content="منصة المتفوق | الموقع الرسمي">
+  <meta property="og:description" content="منصة تعليمية عاملة لطلاب هندسة الميكانيك، تجمع المواد والشروحات وتعرّف بفروع الهندسة ومسارات العمل.">
+  <meta property="og:url" content="https://amr-ammory.github.io/">
+  <meta property="og:image" content="https://amr-ammory.github.io/favicon.png">
+  <meta property="og:image:alt" content="شعار منصة المتفوق">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="منصة المتفوق | الموقع الرسمي">
+  <meta name="twitter:description" content="منصة تعليمية عاملة لطلاب هندسة الميكانيك، تجمع المواد والشروحات وتعرّف بفروع الهندسة ومسارات العمل.">
+  <meta name="twitter:image" content="https://amr-ammory.github.io/favicon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "منصة المتفوق",
+    "alternateName": "المتفوق",
+    "url": "https://amr-ammory.github.io/"
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --gold: #f5a623;
+      --gold-light: #ffcc44;
+      --bg: #0c0a00;
+      --surface: #151108;
+      --surface-2: #1d180b;
+      --text: #f2eee5;
+      --muted: #b9b2a3;
+      --line: rgba(245, 166, 35, .18);
+      --radius: 24px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 82% 8%, rgba(245,166,35,.12), transparent 34rem), var(--bg);
+      color: var(--text);
+      font-family: "Cairo", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar { padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; }
+    .brand img { width: 44px; height: 44px; object-fit: contain; border-radius: 13px; }
+    .brand span { font-size: 1.05rem; }
+    .nav-links { display: flex; align-items: center; gap: 24px; color: var(--muted); font-size: .94rem; }
+    .nav-links a:hover, .text-link:hover { color: var(--gold-light); }
+    .hero { min-height: 590px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr); align-items: center; gap: 64px; padding-block: 74px 82px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--gold-light); font-weight: 700; font-size: .92rem; }
+    .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--gold); border-radius: 5px; }
+    h1 { margin: 18px 0 16px; max-width: 680px; font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.18; letter-spacing: -.045em; }
+    h1 span { color: var(--gold-light); }
+    .lead { max-width: 650px; margin: 0; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.2rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 32px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 10px 22px; border: 1px solid var(--line); border-radius: 14px; font-weight: 750; transition: transform .18s ease, border-color .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .button-primary { background: var(--gold); color: #1c1304; border-color: var(--gold); box-shadow: 0 10px 35px rgba(245,166,35,.19); }
+    .button-primary:hover { background: var(--gold-light); }
+    .button-secondary { background: rgba(255,255,255,.025); }
+    .hero-card { position: relative; isolation: isolate; padding: 30px; border: 1px solid var(--line); border-radius: 28px; background: linear-gradient(145deg, rgba(245,166,35,.09), transparent 55%), var(--surface); box-shadow: 0 30px 90px rgba(0,0,0,.3); }
+    .hero-card::after { position: absolute; z-index: -1; content: ""; inset: 12px -12px -12px 12px; border: 1px solid rgba(245,166,35,.12); border-radius: 28px; }
+    .hero-logo { display: block; width: 126px; height: 126px; object-fit: contain; margin: 0 auto 21px; border-radius: 25px; filter: drop-shadow(0 10px 25px rgba(245,166,35,.13)); }
+    .card-label { color: var(--gold-light); font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-align: center; }
+    .hero-card h2 { margin: 8px 0 7px; text-align: center; font-size: 1.55rem; }
+    .hero-card p { margin: 0; color: var(--muted); text-align: center; font-size: .94rem; }
+    .topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 22px; }
+    .topic { padding: 6px 12px; border: 1px solid rgba(255,255,255,.09); border-radius: 999px; color: #ded7c8; background: rgba(255,255,255,.03); font-size: .82rem; }
+    .section { padding: 68px 0 82px; border-top: 1px solid rgba(255,255,255,.07); }
+    .section-head { max-width: 660px; margin-bottom: 28px; }
+    .section-head h2 { margin: 7px 0 9px; font-size: clamp(1.8rem, 4vw, 2.45rem); line-height: 1.35; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .info-card { min-height: 180px; padding: 23px; border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius); background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 70%), var(--surface); }
+    .info-card .number { color: var(--gold); font-size: .85rem; font-weight: 800; }
+    .info-card h3 { margin: 13px 0 7px; font-size: 1.14rem; }
+    .info-card p { margin: 0; color: var(--muted); font-size: .93rem; }
+    .bottom-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 30px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(100deg, rgba(245,166,35,.10), rgba(245,166,35,.025)); }
+    .bottom-cta h2 { margin: 0 0 4px; font-size: 1.35rem; }
+    .bottom-cta p { margin: 0; color: var(--muted); }
+    .text-link { color: var(--gold-light); font-weight: 750; }
+    footer { padding: 24px 0 32px; color: var(--muted); font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 18px; border-top: 1px solid rgba(255,255,255,.07); padding-top: 20px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; border-radius: 7px; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 30px, 560px); }
+      .nav-links { gap: 14px; font-size: .83rem; }
+      .hero { min-height: auto; grid-template-columns: 1fr; gap: 38px; padding-block: 58px 64px; }
+      .hero-card { width: min(100%, 420px); margin-inline: auto; }
+      .cards { grid-template-columns: 1fr; }
+      .info-card { min-height: 0; }
+      .bottom-cta { align-items: flex-start; flex-direction: column; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 430px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .nav-links { width: 100%; justify-content: space-between; }
+      .hero-card { padding: 24px 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="الصفحة الرئيسية لمنصة المتفوق">
+        <img src="/favicon.png" alt="" width="44" height="44">
+        <span>منصة المتفوق</span>
+      </a>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="/motafawiq-platform/">المنصة</a>
+        <a href="/motafawiq-platform/about.html">من نحن</a>
+        <a href="/motafawiq-platform/branches.html">فروع الهندسة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="main-title">
+      <div>
+        <div class="eyebrow">الموقع الرسمي لمنصة المتفوق</div>
+        <h1 id="main-title">معرفةٌ أوضح،<br><span>وتفوّقٌ أقرب.</span></h1>
+        <p class="lead">منصة المتفوق منصة تعليمية عاملة لطلاب هندسة الميكانيك؛ تجمع المواد والشروحات، وتعرّف بفروع الهندسة ومسارات العمل، في مكان واحد يسهل الرجوع إليه.</p>
+        <div class="actions">
+          <a class="button button-primary" href="/motafawiq-platform/">ادخل إلى المنصة</a>
+          <a class="button button-secondary" href="/motafawiq-platform/branches.html">استكشف فروع الهندسة</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="نبذة عن منصة المتفوق">
+        <img class="hero-logo" src="/favicon.png" alt="شعار منصة المتفوق" width="126" height="126">
+        <div class="card-label">منصة تعليمية متخصصة</div>
+        <h2>منصة المتفوق</h2>
+        <p>محتوى دراسي وتعريفي يساعد الطالب على متابعة تخصصه والتعرّف إلى مجالاته.</p>
+        <div class="topics" aria-label="موضوعات المنصة">
+          <span class="topic">هندسة الميكانيك</span>
+          <span class="topic">المواد والشروحات</span>
+          <span class="topic">فروع الهندسة</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">تعلّم واستكشف</div>
+          <h2>مساحة واحدة لمسارك الهندسي</h2>
+          <p>ابدأ من المواد التي تدرسها، ثم وسّع معرفتك بالتخصصات والفرص المهنية المرتبطة بها.</p>
+        </div>
+        <div class="cards">
+          <article class="info-card">
+            <div class="number">01 / المواد</div>
+            <h3>شروحات ومواد هندسة الميكانيك</h3>
+            <p>ارجع إلى محتوى المنصة التعليمي المنظّم لدعم متابعة مواد التخصص.</p>
+          </article>
+          <article class="info-card">
+            <div class="number">02 / التخصصات</div>
+            <h3>تعرّف إلى فروع الهندسة</h3>
+            <p>اقرأ تعريفات مبسطة عن الفروع الهندسية ومجالاتها الدراسية والمهنية.</p>
+          </article>
+          <article class="info-card">
+            <div class="number">03 / المسار</div>
+            <h3>اربط الدراسة بفرص العمل</h3>
+            <p>استكشف المجالات التي قد يعمل فيها خريجو الفروع المختلفة بعد الدراسة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-bottom:68px">
+      <div class="bottom-cta">
+        <div>
+          <h2>تابع رحلتك التعليمية مع منصة المتفوق</h2>
+          <p>تصفّح محتوى المنصة وصفحاتها التعريفية من الرابط الرسمي.</p>
+        </div>
+        <a class="text-link" href="/motafawiq-platform/">الانتقال إلى الموقع <span aria-hidden="true">←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© منصة المتفوق — الموقع الرسمي</span>
+      <div class="footer-links">
+        <a href="/motafawiq-platform/about.html">من نحن</a>
+        <a href="/motafawiq-platform/branches.html">فروع الهندسة</a>
+        <a href="/motafawiq-platform/">المواد والشروحات</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
